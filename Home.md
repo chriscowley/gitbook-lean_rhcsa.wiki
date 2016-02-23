@@ -1,4 +1,4 @@
-Welcome to the gitbook-lean_rhcsa wiki!
+https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/System_Administrators_Guide/index.html
 
 http://www.certdepot.net
 
